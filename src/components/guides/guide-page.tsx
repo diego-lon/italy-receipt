@@ -3,7 +3,7 @@ import { ArrowRight, CalendarDays, ChevronDown, Clock, ListTree } from "lucide-r
 import { Breadcrumbs, breadcrumbJsonLd } from "@/components/site/breadcrumbs";
 import { mdxComponents } from "@/components/mdx/mdx-components";
 import { proseClassName } from "@/components/mdx/prose";
-import { JsonLd } from "@/components/seo/json-ld";
+import { JsonLd, organizationId, organizationJsonLd, websiteId } from "@/components/seo/json-ld";
 import { Button } from "@/components/ui/button";
 import { loadGuide, loadGuideMetas } from "@/lib/content";
 import { guideToc } from "@/lib/content-source";
@@ -12,7 +12,6 @@ import { getDictionary, interpolate, type Dictionary } from "@/lib/i18n";
 import type { Locale } from "@/lib/i18n/config";
 import { ogImageFile } from "@/lib/metadata";
 import { absoluteUrl, generatorPath, guideIds, pathFor, type GuideId } from "@/lib/routes";
-import { site } from "@/lib/site";
 import { GuideCards } from "./guide-cards";
 import { TocLinks } from "./toc";
 
@@ -47,12 +46,7 @@ export async function GuidePage({ locale, id }: { locale: Locale; id: GuideId })
   const home = pathFor(locale, { type: "home" });
   const guides = pathFor(locale, { type: "guides" });
   const path = pathFor(locale, { type: "guide", id });
-  const publisher = {
-    "@type": "Organization",
-    name: site.name,
-    url: site.url,
-    logo: { "@type": "ImageObject", url: absoluteUrl("/icon-512.png") },
-  };
+  const pageUrl = absoluteUrl(path);
 
   return (
     <>
@@ -60,22 +54,25 @@ export async function GuidePage({ locale, id }: { locale: Locale; id: GuideId })
         data={{
           "@context": "https://schema.org",
           "@graph": [
+            organizationJsonLd(),
             {
               "@type": "Article",
               headline: meta.title,
               description: meta.description,
               inLanguage: locale,
-              url: absoluteUrl(path),
-              mainEntityOfPage: absoluteUrl(path),
+              url: pageUrl,
+              mainEntityOfPage: { "@type": "WebPage", "@id": pageUrl },
               image: absoluteUrl(`/og/${ogImageFile(locale, { type: "guide", id })}`),
+              ...(meta.published && { datePublished: meta.published }),
               dateModified: meta.updated,
-              author: publisher,
-              publisher,
+              author: { "@id": organizationId },
+              publisher: { "@id": organizationId },
+              isPartOf: { "@id": websiteId },
             },
             breadcrumbJsonLd([
               { name: dict.common.home, url: absoluteUrl(home) },
               { name: dict.nav.guides, url: absoluteUrl(guides) },
-              { name: meta.title, url: absoluteUrl(path) },
+              { name: meta.title, url: pageUrl },
             ]),
           ],
         }}

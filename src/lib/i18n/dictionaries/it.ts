@@ -2,9 +2,9 @@ import type { Dictionary } from "./en";
 
 const it: Dictionary = {
   meta: {
-    homeTitle: "Ricevuta prestazione occasionale: crea PDF gratis | ItalyReceipt",
+    homeTitle: "Ricevuta prestazione occasionale: modulo PDF gratis | ItalyReceipt",
     homeDescription:
-      "Crea in pochi minuti la ricevuta per prestazione occasionale: ritenuta d'acconto 20%, INPS oltre € 5.000, marca da bollo da € 2, PDF bilingue. Gratis e privato.",
+      "Genera gratis la ricevuta per prestazione occasionale in PDF: modulo con calcolo ritenuta d'acconto 20%, INPS oltre € 5.000 e marca da bollo € 2. Senza registrazione.",
     guidesTitle: "Guide alla prestazione occasionale senza Partita IVA",
     guidesDescription:
       "Guide chiare e aggiornate sulla prestazione occasionale: ricevuta, ritenuta d'acconto, soglia INPS di € 5.000, marca da bollo e regole per gli stranieri.",
@@ -34,14 +34,14 @@ const it: Dictionary = {
     badge: "Aggiornato alle regole 2026",
     title: "Ricevute per prestazione occasionale, *fatte come si deve*",
     subtitle:
-      "Crea in pochi minuti una *ricevuta per prestazione occasionale* pronta da firmare. Ritenuta d'acconto, INPS e marca da bollo vengono calcolati in automatico: gratis, senza registrazione, e i tuoi dati non lasciano mai il browser.",
+      "Compila online il *modulo di ricevuta per prestazione occasionale* e scarica un PDF pronto da firmare. Ritenuta d'acconto del 20%, INPS e marca da bollo vengono calcolati in automatico: gratis, senza registrazione, e i tuoi dati non lasciano mai il browser.",
     cta: "Crea la tua ricevuta",
     secondaryCta: "Leggi le guide",
     trust: ["100% gratis", "Senza registrazione", "Dati solo sul tuo dispositivo", "PDF bilingue"],
   },
   generator: {
     title: "Generatore di ricevute",
-    subtitle: "Compila i campi: imposte e contributi si calcolano mentre scrivi.",
+    subtitle: "Compila il modello qui sotto: ritenuta d'acconto, INPS e bollo si calcolano mentre scrivi.",
     privacyNote:
       "Tutto resta in questo browser. I tuoi dati vengono salvati in locale, così non devi inserirli di nuovo.",
     clearData: "Cancella dati salvati",
@@ -262,36 +262,52 @@ const it: Dictionary = {
     title: "Domande frequenti",
     items: [
       {
-        q: "Che cos'è la ricevuta per prestazione occasionale?",
-        a: "È il documento che rilasci quando vieni pagato per un lavoro autonomo occasionale senza Partita IVA. Indica chi ha svolto il lavoro, per chi, il compenso lordo, l'eventuale ritenuta d'acconto e il netto a pagare.",
+        q: "Che cos'è una ricevuta per prestazione occasionale?",
+        a: "È il documento fiscale che rilasci quando vieni pagato per un incarico di lavoro autonomo occasionale senza Partita IVA (art. 2222 c.c. e art. 67, c. 1, lett. l, TUIR). Attesta i soggetti coinvolti, l'attività svolta, il compenso lordo, l'eventuale ritenuta e il netto incassato: scopri chi può usarla nella [guida per lavorare senza Partita IVA](/it/lavorare-senza-partita-iva/).",
       },
       {
-        q: "C'è un limite di € 5.000 per la prestazione occasionale?",
-        a: "Non come tetto ai compensi: quella di € 5.000 è la soglia INPS. Se la superi nello stesso anno solare, sommando tutti i committenti, i contributi sono dovuti sulla parte eccedente. A rendere occasionale un lavoro è la sua natura (non abituale, non continuativo), non l'importo.",
+        q: "Come si compila una ricevuta per prestazione occasionale e quali dati deve contenere?",
+        a: "Deve riportare numero progressivo e data, i tuoi dati con codice fiscale, i dati del committente (codice fiscale o P. IVA), descrizione puntuale del lavoro, compenso lordo e netto, esclusione IVA (art. 5 D.P.R. 633/1972), dichiarazione sulla soglia INPS dei € 5.000, modalità di pagamento e firma. Segui tutti i passaggi su [come fare la ricevuta per prestazione occasionale](/it/come-fare-ricevuta-prestazione-occasionale/).",
       },
       {
-        q: "Quale ritenuta si applica?",
-        a: "Il 20% (ritenuta d'acconto) se il committente è un'azienda, un'associazione o un professionista italiano. Nessuna ritenuta se il committente è un privato o un'azienda estera. Ai non residenti pagati da un'azienda italiana si applica il 30% a titolo d'imposta, salvo convenzione contro le doppie imposizioni.",
+        q: "Qual è la differenza tra modulo, fac-simile di ricevuta e fattura?",
+        a: "La fattura (oggi elettronica tramite SDI) può essere emessa solo da chi possiede la Partita IVA; chi svolge lavoro occasionale emette invece una ricevuta di pagamento fuori campo IVA. Il fac-simile mostra un esempio già compilato, mentre il modulo è la struttura pronta da riempire: trovi entrambi nel nostro [fac-simile e modulo di ricevuta](/it/fac-simile-ricevuta-prestazione-occasionale/).",
+      },
+      {
+        q: "È possibile generare una ricevuta senza Partita IVA?",
+        a: "Sì, purché la prestazione sia realmente occasionale, cioè sporadica, non abituale, non continuativa e priva di organizzazione professionale. Se invece lavori con regolarità o in modo continuativo, l'apertura della Partita IVA è obbligatoria a prescindere dall'importo incassato.",
+      },
+      {
+        q: "Come funziona la ritenuta d'acconto del 20% e quando va applicata?",
+        a: "Si applica quando il committente è un sostituto d'imposta italiano (azienda, ente, associazione o professionista con P. IVA ordinaria): trattiene il 20% dal compenso lordo e lo versa allo Stato con F24 come anticipo sulla tua IRPEF. Non si applica (0%) se il cliente è un privato cittadino, un forfettario o un soggetto estero senza sede in Italia. Ai non residenti pagati da aziende italiane per lavori svolti in Italia si applica il 30% a titolo d'imposta, salvo convenzione bilaterale.",
+      },
+      {
+        q: "Come si calcola l'importo netto da ricevere (o il lordo partendo dal netto)?",
+        a: "Sotto € 5.000 annui con un'azienda italiana sottrai il 20% di ritenuta dal lordo: su € 1.000 lordi incassi € 800 netti. Se hai pattuito il netto in tasca, dividi per 0,80 (€ 800 / 0,80 = € 1.000 lordi) oppure usa il pulsante “Parti dal netto” integrato nel generatore.",
+      },
+      {
+        q: "Cosa succede quando si supera la soglia annua di € 5.000 per i contributi INPS?",
+        a: "€ 5.000 non è un limite massimo di reddito né una fascia esentasse (l'IRPEF è dovuta dal primo euro), ma la soglia annua della Gestione Separata INPS sommata su tutti i committenti per cassa. Solo sulla parte eccedente € 5.000 sono dovuti i contributi (33,72% nel 2026, o 24% se hai già altra previdenza obbligatoria), per 2/3 a carico del committente e per 1/3 trattenuto in ricevuta: leggi la guida sul [limite dei 5.000 euro](/it/limite-5000-euro-prestazione-occasionale/).",
       },
       {
         q: "Quando serve la marca da bollo da € 2?",
-        a: "Quando la ricevuta supera € 77,47. Applica una marca da bollo da € 2 sull'originale (puoi riportarne il numero identificativo sulla ricevuta). I € 2 puoi addebitarli al committente.",
+        a: "È obbligatoria quando il compenso lordo supera € 77,47. Acquista un contrassegno da € 2 con data pari o antecedente a quella della ricevuta, applicalo sull'originale e riporta il codice di 14 cifre sul documento; puoi addebitare i € 2 al committente fuori ritenuta.",
       },
       {
-        q: "Mi serve la Partita IVA?",
-        a: "Non per il lavoro occasionale. Ti serve quando l'attività diventa abituale, continuativa o organizzata, indipendentemente da quanto guadagni.",
+        q: "Esiste un'alternativa digitale gratuita al blocchetto delle ricevute cartaceo?",
+        a: "Sì: non è obbligatorio usare i blocchetti prestampati da cartoleria. Un PDF numerato progressivamente con tutte le diciture di legge ha pieno valore; il foglio cartaceo originale serve solo per incollare materialmente la marca da bollo fisica da € 2 sopra € 77,47.",
       },
       {
-        q: "Gli stranieri possono usare ItalyReceipt?",
-        a: "Sì, serve un codice fiscale italiano. Il generatore gestisce lavoratori non residenti e committenti esteri e crea PDF bilingui (italiano + inglese, spagnolo, francese o tedesco).",
+        q: "Anche stranieri e non residenti possono emettere ricevuta con ItalyReceipt?",
+        a: "Sì, basta possedere un codice fiscale italiano (e un permesso di soggiorno abilitante al lavoro per i cittadini extra-UE in Italia). Il generatore gestisce non residenti al 30%, esenzioni da convenzione, clienti esteri e PDF bilingui: approfondisci nella guida su [prestazione occasionale per stranieri e non residenti](/it/prestazione-occasionale-stranieri-non-residenti/).",
       },
       {
-        q: "I miei dati sono al sicuro?",
-        a: "I tuoi dati non lasciano mai il dispositivo: il PDF viene creato nel browser e i dati sono salvati solo nella sua memoria locale. Puoi cancellarli in qualsiasi momento con “Cancella dati salvati”.",
+        q: "Posso scaricare la ricevuta in PDF gratuitamente e i miei dati sono al sicuro?",
+        a: "Sì, la creazione e il download del PDF sono gratuiti al 100% e senza registrazione. Tutto avviene nel tuo browser: nomi, codici fiscali, importi e IBAN restano solo nella memoria locale del dispositivo e non vengono mai inviati a nessun server, come illustrato nell'[informativa privacy](/it/privacy/).",
       },
       {
-        q: "Devo firmare la ricevuta?",
-        a: "Sì. Stampala e firmala, oppure firma il PDF digitalmente, poi inviala al committente. Conservane una copia per almeno cinque anni.",
+        q: "ItalyReceipt sostituisce il commercialista e devo firmare la ricevuta?",
+        a: "No: ItalyReceipt genera un modello di ricevuta sulla base delle regole generali e non sostituisce la consulenza di un commercialista o di un CAF. Ricorda sempre di firmare la ricevuta (a mano o con firma digitale), inviarla al committente e conservarne copia con la prova del pagamento per almeno cinque anni.",
       },
     ],
   },

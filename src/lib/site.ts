@@ -18,5 +18,5 @@ export const site = {
     consent: "italyreceipt:consent:v1",
   },
   /** Date the tax rules shown on the site were last reviewed. */
-  rulesReviewed: "2026-11-10",
+  rulesReviewed: "2026-11-30",
 } as const;

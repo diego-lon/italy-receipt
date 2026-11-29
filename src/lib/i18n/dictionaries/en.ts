@@ -1,8 +1,8 @@
 const en = {
   meta: {
-    homeTitle: "Prestazione Occasionale Receipt Generator — Free PDF | ItalyReceipt",
+    homeTitle: "Italian Occasional Work Receipt Generator — Free PDF | ItalyReceipt",
     homeDescription:
-      "Create an Italian occasional work receipt (prestazione occasionale) in minutes: 20% withholding, INPS above €5,000, €2 stamp duty, bilingual PDF. Free and private.",
+      "Generate a free prestazione occasionale receipt (Italian freelance receipt without VAT) in PDF: 20% withholding tax, €5,000 INPS rule, €2 stamp & bilingual output.",
     guidesTitle: "Guides to Working in Italy Without a VAT Number",
     guidesDescription:
       "Clear, up-to-date guides on prestazione occasionale: receipts, withholding tax, the €5,000 INPS threshold, stamp duty and rules for foreigners.",
@@ -32,14 +32,14 @@ const en = {
     badge: "Updated for 2026 rules",
     title: "Italian occasional work receipts, *done right*",
     subtitle:
-      "Create a ready-to-sign *ricevuta per prestazione occasionale* in minutes. Withholding tax, INPS and stamp duty are calculated for you — free, no sign-up, and your data never leaves your browser.",
+      "Create a ready-to-sign *ricevuta per prestazione occasionale* — the Italian freelance receipt template without VAT — in minutes. Withholding tax, INPS and stamp duty are calculated for you: free, no sign-up, and your data never leaves your browser.",
     cta: "Create your receipt",
     secondaryCta: "Read the guides",
     trust: ["100% free", "No sign-up", "Data stays on your device", "Bilingual PDF"],
   },
   generator: {
     title: "Receipt generator",
-    subtitle: "Fill in the details: taxes are calculated as you type.",
+    subtitle: "Fill in the receipt template below: withholding tax, INPS and stamp duty update live as you type.",
     privacyNote:
       "Everything stays in this browser. Your details are saved locally so you don't have to type them again.",
     clearData: "Clear saved data",
@@ -259,36 +259,52 @@ const en = {
     title: "Frequently asked questions",
     items: [
       {
-        q: "What is a prestazione occasionale receipt?",
-        a: "It's the document you issue when you're paid for occasional self-employed work in Italy without a VAT number (Partita IVA). It states who did the work, for whom, the gross amount, any withholding tax and the net amount to be paid.",
+        q: "What is an Italian occasional work receipt (ricevuta per prestazione occasionale)?",
+        a: "It is the legal tax receipt you issue when getting paid for a one-off or sporadic freelance job in Italy without a VAT number (Partita IVA), governed by art. 2222 of the Civil Code and art. 67(1)(l) TUIR. See our [guide to freelancing in Italy without a VAT number](/en/freelance-italy-without-vat/) for who can use it.",
       },
       {
-        q: "Is there a €5,000 limit for occasional work?",
-        a: "Not as an income cap. €5,000 is the INPS threshold: above it, in the same calendar year and across all clients, social security contributions are due on the excess. What makes work occasional is its nature (not habitual, not continuous), not the amount.",
+        q: "How do I fill out an occasional work receipt, and what must it include?",
+        a: "Include a progressive receipt number and date, your details and Italian codice fiscale, the client's details and VAT/tax code, a clear description of the job, gross and net amounts, the VAT exclusion note (art. 5 DPR 633/1972), the €5,000 INPS declaration, payment details and your signature. Follow our [step-by-step guide to invoicing without VAT](/en/how-to-invoice-without-vat-in-italy/).",
       },
       {
-        q: "How much tax is withheld?",
-        a: "20% (ritenuta d'acconto) when the client is an Italian business, association or professional. No withholding when the client is a private individual or a foreign company. Non-residents paid by an Italian business have 30% withheld as a final tax, unless a tax treaty applies.",
+        q: "What is the difference between an Italian occasional work receipt and a VAT invoice (fattura)?",
+        a: "A fattura (typically an XML e-invoice sent via Italy's SDI system) can only be issued by Partita IVA holders. Occasional work falls outside VAT, so a signed PDF or paper receipt is the correct document — even when an international client asks for an [Italian invoice template](/en/invoice-template-italy/).",
       },
       {
-        q: "When do I need the €2 stamp?",
-        a: "When the receipt is above €77.47. Put a €2 marca da bollo on the original (you can write its serial number on the receipt). You can charge the €2 to the client.",
+        q: "Can I legally issue a receipt in Italy without a VAT number (Partita IVA)?",
+        a: "Yes, provided the activity is genuinely occasional — not habitual, continuous or organised as a business. If you perform services regularly or on an ongoing basis, you must open a Partita IVA regardless of how little you earn.",
       },
       {
-        q: "Do I need a VAT number (Partita IVA)?",
-        a: "Not for occasional work. You need one when the activity becomes habitual, continuous or organised — regardless of how much you earn.",
+        q: "How does the 20% withholding tax (ritenuta d'acconto) work, and when does it apply?",
+        a: "When your client is an Italian company, association or VAT-registered professional (except flat-rate regime forfettario businesses), they deduct 20% from the gross fee as an advance on your Italian income tax and pay it to the State via form F24. Private individuals and foreign clients without an Italian branch apply 0% withholding. Non-residents paid by an Italian business for work done in Italy face a 30% final withholding tax unless reduced by a double tax treaty.",
       },
       {
-        q: "Can foreigners use ItalyReceipt?",
-        a: "Yes. You need an Italian codice fiscale. The generator handles non-resident workers and foreign clients, and creates bilingual PDFs (Italian + English, Spanish, French or German).",
+        q: "How do I calculate the net amount to receive (or go from net back to gross)?",
+        a: "Below €5,000 with an Italian business client, subtract 20% withholding from the gross: €1,000 gross gives €800 net. If you agreed a take-home net price, divide by 0.80 (€800 / 0.80 = €1,000 gross), or use the “Start from the net amount” calculator inside the generator.",
       },
       {
-        q: "Is my data safe?",
-        a: "Your data never leaves your device: the PDF is created in your browser and the details are saved only in its local storage. You can delete them at any time with “Clear saved data”.",
+        q: "What happens when occasional earnings exceed the €5,000 annual threshold?",
+        a: "€5,000 is neither an income cap nor a tax-free allowance — income tax (IRPEF) applies from the first euro. €5,000 is the annual INPS Gestione Separata threshold across all clients (cash basis): above it, social security contributions (33.72% in 2026, or 24% if you have other mandatory coverage) are due only on the excess, split 2/3 to the client and 1/3 deducted from your receipt. Read the [€5,000 limit guide](/en/5000-euro-limit-italy/).",
       },
       {
-        q: "Do I need to sign the receipt?",
-        a: "Yes. Print and sign it, or sign the PDF digitally, then send it to your client. Keep a copy for at least five years.",
+        q: "When do I need the €2 revenue stamp (marca da bollo)?",
+        a: "Whenever the gross fee on the receipt exceeds €77.47. Buy a €2 marca da bollo on or before the receipt date, affix it to the signed original, record its 14-digit serial number on the document, and optionally charge the €2 to the client (exempt from withholding).",
+      },
+      {
+        q: "Do I need a paper receipt book, or can I generate a digital PDF?",
+        a: "You do not need a pre-printed paper receipt pad: a sequentially numbered PDF created with all mandatory legal statements is completely valid. If the €2 physical revenue stamp applies (above €77.47), stick it on the printed original and keep a copy.",
+      },
+      {
+        q: "Can foreigners and non-residents use ItalyReceipt?",
+        a: "Yes, as long as you have an Italian codice fiscale (and a work-eligible residence permit if you are a non-EU citizen in Italy). The generator supports non-resident 30% withholding, treaty overrides, foreign clients and bilingual PDFs — see [prestazione occasionale for foreigners](/en/prestazione-occasionale-foreigners/).",
+      },
+      {
+        q: "Is the PDF receipt generator really free, and where is my data stored?",
+        a: "Yes, downloading the PDF is 100% free with no account required. Everything runs locally in your browser: names, tax codes, IBANs and amounts stay in your device's local storage and are never uploaded to any server. Details are in our [privacy policy](/en/privacy/).",
+      },
+      {
+        q: "Does ItalyReceipt replace a tax adviser, and do I need to sign the receipt?",
+        a: "ItalyReceipt generates a receipt template based on general Italian rules and does not replace personalised advice from a commercialista or CAF. Always sign the receipt (by hand or with a valid digital signature), send it to your client and retain copies with payment proof for at least five years.",
       },
     ],
   },

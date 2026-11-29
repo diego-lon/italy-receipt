@@ -263,36 +263,52 @@ const es: Dictionary = {
     title: "Preguntas frecuentes",
     items: [
       {
-        q: "¿Qué es un recibo de prestazione occasionale?",
-        a: "Es el documento que emites cuando te pagan por un trabajo autónomo ocasional en Italia sin número de IVA (Partita IVA). Indica quién hizo el trabajo, para quién, el importe bruto, la retención si la hay y el importe neto que se debe pagar.",
+        q: "¿Qué es un recibo de prestazione occasionale en Italia?",
+        a: "Es el documento fiscal que emites cuando cobras un trabajo autónomo puntual en Italia sin número de IVA (Partita IVA), regulado por el art. 2222 del Código Civil italiano y el art. 67.1.l del TUIR. Consulta nuestra [guía para trabajar en Italia sin Partita IVA](/es/trabajar-en-italia-sin-partita-iva/) para saber quién puede usarlo.",
       },
       {
-        q: "¿Hay un límite de 5.000 € para el trabajo ocasional?",
-        a: "No como tope de ingresos. 5.000 € es el umbral del INPS: por encima de esa cifra, en el mismo año natural y sumando todos los clientes, se pagan cotizaciones sociales sobre el exceso. Lo que hace ocasional un trabajo es su naturaleza (no habitual, no continuado), no el importe.",
+        q: "¿Cómo se rellena el recibo y qué datos obligatorios debe incluir?",
+        a: "Debe incluir número correlativo y fecha, tus datos con tu codice fiscale italiano, los datos del cliente (Partita IVA o código fiscal), descripción clara del trabajo, importe bruto y neto, mención de exclusión de IVA (art. 5 DPR 633/1972), declaración del umbral de 5.000 € del INPS, forma de pago y tu firma. Tienes el proceso detallado en [cómo facturar en Italia sin Partita IVA](/es/como-facturar-en-italia-sin-iva/).",
       },
       {
-        q: "¿Cuánto se retiene?",
-        a: "Un 20 % (ritenuta d'acconto) cuando el cliente es una empresa, asociación o profesional italiano. No hay retención si el cliente es un particular o una empresa extranjera. A los no residentes que cobran de una empresa italiana se les retiene un 30 % como impuesto definitivo, salvo que se aplique un convenio de doble imposición.",
+        q: "¿Qué diferencia hay entre un recibo de trabajo ocasional y una factura (fattura)?",
+        a: "En Italia, una fattura (hoy electrónica a través del sistema SDI) solo puede emitirla quien tiene Partita IVA. El trabajo ocasional queda fuera del IVA, por lo que el justificante legal es un recibo firmado en PDF o papel: consulta nuestra [plantilla de recibo para Italia](/es/plantilla-recibo-italia/).",
       },
       {
-        q: "¿Cuándo necesito el timbre de 2 €?",
-        a: "Cuando el recibo supera los 77,47 €. Pega una marca da bollo de 2 € en el original (puedes anotar su número de serie en el recibo). Puedes cobrarle los 2 € al cliente.",
+        q: "¿Se puede emitir un recibo en Italia sin tener Partita IVA?",
+        a: "Sí, siempre que la actividad sea verdaderamente ocasional: esporádica, no habitual, no continuada ni organizada como negocio. Si prestas servicios de forma regular o continuada, en Italia es obligatorio abrir Partita IVA con independencia de lo que ingreses.",
       },
       {
-        q: "¿Necesito número de IVA (Partita IVA)?",
-        a: "No para un trabajo ocasional. Lo necesitas cuando la actividad se vuelve habitual, continuada u organizada, ganes lo que ganes.",
+        q: "¿Cómo funciona la retención del 20 % (ritenuta d'acconto) y cuándo se aplica?",
+        a: "Cuando el cliente es una empresa, asociación o profesional italiano con Partita IVA ordinaria, retiene un 20 % del importe bruto como anticipo de tu impuesto sobre la renta en Italia (IRPEF) y lo ingresa al Estado con el modelo F24. Los particulares, los clientes en regime forfettario y las empresas extranjeras sin presencia en Italia no aplican retención (0 %). A los no residentes pagados por empresas italianas por trabajos realizados en Italia se les aplica un 30 % definitivo, salvo convenio de doble imposición.",
       },
       {
-        q: "¿Pueden usar ItalyReceipt los extranjeros?",
-        a: "Sí. Necesitas un codice fiscale italiano. El generador contempla a trabajadores no residentes y clientes extranjeros, y crea PDF bilingües (italiano + inglés, español, francés o alemán).",
+        q: "¿Cómo calculo el importe neto a cobrar (o el bruto a partir del neto)?",
+        a: "Por debajo de 5.000 € anuales con una empresa italiana, resta el 20 % de retención al bruto: de 1.000 € brutos cobras 800 € netos. Si pactaste el importe neto en mano, divide entre 0,80 (800 € / 0,80 = 1.000 € brutos) o usa la calculadora inversa integrada en el generador.",
       },
       {
-        q: "¿Están seguros mis datos?",
-        a: "Tus datos nunca salen de tu dispositivo: el PDF se crea en tu navegador y los datos se guardan solo en su almacenamiento local. Puedes borrarlos cuando quieras con «Borrar datos guardados».",
+        q: "¿Qué ocurre al superar el umbral anual de 5.000 € de cotización al INPS?",
+        a: "Los 5.000 € no son un límite máximo de ingresos ni un mínimo exento de IRPEF (el impuesto sobre la renta cuenta desde el primer euro), sino el umbral anual de la Gestione Separata del INPS sumando todos tus clientes por criterio de caja. Solo sobre la parte que supera 5.000 € se cotiza (33,72 % en 2026, o 24 % si ya tienes otra cobertura obligatoria), repartido en 2/3 para el cliente y 1/3 descontado en tu recibo: lee la [guía del límite de 5.000 € en Italia](/es/limite-5000-euros-italia/).",
       },
       {
-        q: "¿Tengo que firmar el recibo?",
-        a: "Sí. Imprímelo y fírmalo, o firma el PDF digitalmente, y después envíaselo a tu cliente. Guarda una copia durante al menos cinco años.",
+        q: "¿Cuándo hace falta el timbre fiscal de 2 € (marca da bollo)?",
+        a: "Cuando el importe bruto del recibo supera los 77,47 €. Debes comprar una marca da bollo italiana de 2 € con fecha igual o anterior a la del recibo, pegarla en el original, indicar su código de 14 dígitos y, si lo acuerdas, repercutir los 2 € al cliente (exentos de retención).",
+      },
+      {
+        q: "¿Hace falta un talonario en papel o sirve el recibo digital en PDF?",
+        a: "No necesitas comprar un talonario impreso: un PDF numerado correlativamente con todas las menciones legales italianas es plenamente válido. El ejemplar en papel solo es necesario cuando hay que adherir físicamente la marca da bollo de 2 € en recibos de más de 77,47 €.",
+      },
+      {
+        q: "¿Pueden usar ItalyReceipt extranjeros y personas no residentes en Italia?",
+        a: "Sí, siempre que dispongas de un codice fiscale italiano (y de un permiso de residencia que autorice a trabajar si eres ciudadano extracomunitario en Italia). El generador gestiona el 30 % para no residentes, convenios fiscales, clientes extranjeros y PDF bilingües: consulta [prestazione occasionale para extranjeros](/es/prestazione-occasionale-extranjeros/).",
+      },
+      {
+        q: "¿Puedo descargar el recibo en PDF gratis y están protegidos mis datos?",
+        a: "Sí, generar y descargar el PDF es 100 % gratuito y sin registro. Todo se ejecuta en tu navegador: tus datos quedan guardados únicamente en el almacenamiento local de tu dispositivo y nunca se envían a ningún servidor, tal como detallamos en nuestra [política de privacidad](/es/privacidad/).",
+      },
+      {
+        q: "¿Sustituye ItalyReceipt a un asesor fiscal y tengo que firmar el recibo?",
+        a: "ItalyReceipt genera una plantilla de recibo conforme a las reglas generales italianas y no sustituye el asesoramiento de un commercialista o CAF. Firma siempre el recibo (a mano o con firma digital), envíalo al cliente y conserva copia junto con el justificante de cobro durante al menos cinco años.",
       },
     ],
   },

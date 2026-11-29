@@ -271,36 +271,52 @@ const de: Dictionary = {
     title: "Häufige Fragen",
     items: [
       {
-        q: "Was ist eine Quittung für Prestazione occasionale?",
-        a: "Das ist der Beleg, den du ausstellst, wenn du in Italien ohne Partita IVA (italienische USt-IdNr.) für eine gelegentliche selbstständige Tätigkeit bezahlt wirst. Darauf steht, wer die Leistung für wen erbracht hat, der Bruttobetrag, eine eventuelle Quellensteuer und der auszuzahlende Nettobetrag.",
+        q: "Was ist eine Quittung für Prestazione occasionale in Italien?",
+        a: "Das ist der steuerliche Abrechnungsbeleg für eine gelegentliche selbstständige Tätigkeit in Italien ohne eigene USt-IdNr. (Partita IVA) nach Art. 2222 Codice civile und Art. 67 Abs. 1 Buchst. l TUIR. Wer diese Regelung nutzen darf, erfährst du im Ratgeber [In Italien arbeiten ohne Partita IVA](/de/in-italien-arbeiten-ohne-partita-iva/).",
       },
       {
-        q: "Gibt es eine 5.000-Euro-Grenze für Gelegenheitsarbeit?",
-        a: "Nicht als Einkommensobergrenze. 5.000 € sind die INPS-Schwelle: Darüber fallen im selben Kalenderjahr, über alle Auftraggeber zusammengerechnet, Sozialversicherungsbeiträge auf den übersteigenden Betrag an. Ob eine Tätigkeit gelegentlich ist, hängt von ihrer Art ab (nicht regelmäßig, nicht dauerhaft), nicht vom Betrag.",
+        q: "Wie fülle ich die Quittung aus und welche Pflichtangaben gehören darauf?",
+        a: "Erforderlich sind eine fortlaufende Nummer und das Datum, deine Daten samt italienischem Codice fiscale, die Kundendaten (Partita IVA oder Steuernummer), eine genaue Leistungsbeschreibung, Brutto- und Nettobetrag, der Mehrwertsteuer-Hinweis (Art. 5 DPR 633/1972), die 5.000-€-INPS-Erklärung, Zahlungsdaten und deine Unterschrift. Alle Schritte zeigt [Rechnung in Italien ohne USt-IdNr. schreiben](/de/rechnung-in-italien-ohne-ust-id/).",
       },
       {
-        q: "Wie viel Steuer wird einbehalten?",
-        a: "20 % (Ritenuta d'acconto), wenn dein Auftraggeber ein italienisches Unternehmen, ein Verein oder ein Freiberufler ist. Kein Einbehalt, wenn er eine Privatperson oder ein ausländisches Unternehmen ist. Nichtansässigen, die von einem italienischen Unternehmen bezahlt werden, werden 30 % als abgeltende Quellensteuer einbehalten, sofern kein Doppelbesteuerungsabkommen greift.",
+        q: "Worin liegt der Unterschied zwischen einer Quittung (Ricevuta) und einer Rechnung (Fattura)?",
+        a: "Eine Fattura (in Italien meist als elektronische XML-Rechnung über das SDI-System) dürfen nur Inhaber einer Partita IVA ausstellen. Gelegentliche Arbeit unterliegt keiner Mehrwertsteuer – der gesetzlich vorgesehene Beleg ist daher eine unterschriebene Quittung als PDF oder auf Papier, wie in unserer [Quittungs-Vorlage für Italien](/de/quittung-vorlage-italien/) dargestellt.",
       },
       {
-        q: "Wann brauche ich die Stempelmarke zu 2 €?",
-        a: "Wenn die Quittung über 77,47 € liegt. Klebe eine Marca da bollo zu 2 € auf das Original (ihre Seriennummer kannst du auf der Quittung angeben). Die 2 € kannst du dem Auftraggeber berechnen.",
+        q: "Darf ich in Italien ohne Partita IVA eine Quittung ausstellen?",
+        a: "Ja, sofern der Auftrag tatsächlich gelegentlich ist – also einmalig oder sporadisch, weder regelmäßig noch dauerhaft oder unternehmerisch organisiert. Bei laufender oder planmäßig wiederholter Tätigkeit ist in Italien unabhängig von der Umsatzhöhe eine Partita IVA erforderlich.",
       },
       {
-        q: "Brauche ich eine Partita IVA (USt-IdNr.)?",
-        a: "Nicht für gelegentliche Arbeit. Du brauchst sie, sobald die Tätigkeit regelmäßig, dauerhaft oder organisiert wird – egal, wie viel du verdienst.",
+        q: "Wie funktioniert die 20-%-Quellensteuer (Ritenuta d'acconto) und wann fällt sie an?",
+        a: "Ist dein Auftraggeber ein italienisches Unternehmen, ein Verein oder ein Freiberufler im Regelbesteuerungsverfahren, behält er 20 % des Bruttohonorars als Vorauszahlung auf deine italienische Einkommensteuer (IRPEF) ein und führt sie per Formular F24 ab. Bei Privatpersonen, Kunden im Regime forfettario und ausländischen Kunden ohne Niederlassung in Italien erfolgt kein Abzug (0 %). Steuerlich Nichtansässigen ziehen italienische Firmen für Arbeit in Italien 30 % Abgeltungsteuer ab, sofern kein Doppelbesteuerungsabkommen greift.",
       },
       {
-        q: "Können Ausländer ItalyReceipt nutzen?",
-        a: "Ja. Du brauchst einen italienischen Codice fiscale. Der Generator berücksichtigt Nichtansässige und ausländische Auftraggeber und erstellt zweisprachige PDFs (Italienisch + Englisch, Spanisch, Französisch oder Deutsch).",
+        q: "Wie berechne ich den Auszahlungsbetrag netto (oder das Brutto aus dem Netto)?",
+        a: "Unterhalb von 5.000 € Jahressumme bei einem italienischen Geschäftskunden ziehst du 20 % Quellensteuer vom Brutto ab: Aus 1.000 € brutto werden 800 € netto. Hast du ein Nettohonorar vereinbart, teile durch 0,80 (800 € / 0,80 = 1.000 € brutto) oder nutze den Rückwärtsrechner direkt im Generator.",
       },
       {
-        q: "Sind meine Daten sicher?",
-        a: "Deine Daten verlassen nie dein Gerät: Das PDF wird in deinem Browser erstellt, und die Angaben werden nur in dessen lokalem Speicher abgelegt. Du kannst sie jederzeit über „Gespeicherte Daten löschen“ entfernen.",
+        q: "Was passiert beim Überschreiten der jährlichen 5.000-€-Schwelle beim INPS?",
+        a: "5.000 € sind weder eine Verdienstgrenze noch ein Einkommensteuer-Freibetrag (IRPEF fällt ab dem ersten Euro an), sondern die Jahresschwelle der INPS Gestione Separata über alle Kunden hinweg nach Zuflussprinzip. Nur auf den Teil über 5.000 € werden Sozialversicherungsbeiträge fällig (2026: 33,72 % bzw. 24 % bei anderweitiger Pflichtversicherung), aufgeteilt in 2/3 für den Kunden und 1/3 Abzug auf deiner Quittung – Details im Ratgeber zur [5.000-Euro-Grenze in Italien](/de/5000-euro-grenze-italien/).",
       },
       {
-        q: "Muss ich die Quittung unterschreiben?",
-        a: "Ja. Druck sie aus und unterschreib sie oder unterschreib das PDF digital und schick es dann an deinen Auftraggeber. Bewahre eine Kopie mindestens fünf Jahre auf.",
+        q: "Wann benötige ich die 2-€-Stempelmarke (Marca da bollo)?",
+        a: "Sobald das Bruttohonorar einer Quittung 77,47 € übersteigt. Kaufe spätestens am Quittungsdatum eine italienische Marca da bollo über 2 €, klebe sie auf das Original, trage die 14-stellige Kennnummer ein und berechne die 2 € optional quellensteuerfrei an den Kunden weiter.",
+      },
+      {
+        q: "Brauche ich einen Quittungsblock aus Papier oder genügt ein digitales PDF?",
+        a: "Ein vorgedruckter Papierblock ist nicht nötig: Ein fortlaufend nummeriertes PDF mit allen italienischen Pflichtangaben ersetzt ihn vollständig. Ein unterschriebenes Papieroriginal wird nur benötigt, wenn ab 77,47 € die physische 2-€-Stempelmarke aufgeklebt werden muss.",
+      },
+      {
+        q: "Können auch Ausländer und Nichtansässige ItalyReceipt nutzen?",
+        a: "Ja, mit einem italienischen Codice fiscale (sowie einem zur Erwerbstätigkeit berechtigenden Aufenthaltstitel bei Nicht-EU-Bürgern in Italien). Der Generator unterstützt die 30-%-Regel für Nichtansässige, DBA-Befreiungen, Auslandskunden und zweisprachige PDFs – siehe [Prestazione occasionale für Ausländer](/de/prestazione-occasionale-auslaender/).",
+      },
+      {
+        q: "Ist der PDF-Download wirklich kostenlos und bleiben meine Daten privat?",
+        a: "Ja, Erstellung und Download des PDFs sind zu 100 % kostenlos und ohne Registrierung. Alles läuft lokal in deinem Browser: Deine Eingaben werden ausschließlich im lokalen Speicher deines Geräts gesichert und nie an Server gesendet – mehr dazu in unserer [Datenschutzerklärung](/de/datenschutz/).",
+      },
+      {
+        q: "Ersetzt ItalyReceipt eine Steuerberatung und muss ich die Quittung unterschreiben?",
+        a: "ItalyReceipt erstellt eine Quittungsvorlage auf Basis der allgemeinen italienischen Vorschriften und ersetzt keine individuelle Beratung durch einen Commercialista oder ein CAF. Unterschreibe jede Quittung (handschriftlich oder digital), sende sie dem Kunden und bewahre Kopien samt Zahlungsnachweis mindestens fünf Jahre auf.",
       },
     ],
   },

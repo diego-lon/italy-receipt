@@ -1,0 +1,113 @@
+export const meta = {
+  title: "Datenschutzerklärung & Cookie-Richtlinie",
+  seoTitle: "Datenschutz & Cookies",
+  description: "Wie ItalyReceipt personenbezogene Daten schützt: Der Quittungs-Generator läuft lokal im Browser, Google Analytics und AdSense nur mit Einwilligung, DSGVO-Rechte.",
+  updated: "2026-11-30",
+  readingMinutes: 6,
+}
+
+Diese Erklärung informiert darüber, welche personenbezogenen Daten ItalyReceipt (`italyreceipt.com`) zu welchen Zwecken verarbeitet und welche Wahlmöglichkeiten du hast. Kurz gefasst: Der Quittungs-Generator läuft vollständig in deinem Browser – was du dort eingibst, erreicht uns nie. Cookies für Statistik und personalisierte Werbung werden nur gesetzt, wenn du einwilligst.
+
+## Verantwortlicher
+
+Verantwortlicher für die Datenverarbeitung ist Diego Longo, der ItalyReceipt als persönliches Projekt betreibt. Bei Fragen zum Datenschutz oder zur Ausübung deiner Rechte erreichst du ihn unter [dev.diego.longo@gmail.com](mailto:dev.diego.longo@gmail.com).
+
+## Der Quittungs-Generator: Deine Daten bleiben auf deinem Gerät
+
+Der [Quittungs-Generator](/de/#generator) führt sämtliche Berechnungen und die PDF-Erstellung direkt in deinem Browser aus:
+
+- Alle Eingaben im Formular – wie Namen, *codice fiscale*, Anschriften, Beträge, IBAN und Notizen – werden **niemals** an uns oder an fremde Server übertragen.
+- Damit das Formular bei deinem nächsten Besuch vorausgefüllt ist, werden die Angaben ausschließlich im lokalen Speicher (*local storage*) deines Browsers unter dem Schlüssel `italyreceipt:draft:v1` abgelegt, bis du sie löschst.
+- Du kannst sie jederzeit über die Schaltfläche **Gespeicherte Daten löschen** im Generator oder über die Website-Einstellungen deines Browsers entfernen.
+- PDFs werden lokal auf deinem Gerät erzeugt und nirgendwo hochgeladen.
+
+Da wir diese Daten nie erhalten, können wir sie weder einsehen noch für dich ändern oder löschen: Sie stehen vollständig unter deiner Kontrolle. Nutzt du einen fremden oder geteilten Computer, lösche die gespeicherten Daten nach der Nutzung.
+
+## Cookies und lokaler Speicher (Local Storage)
+
+| Name | Anbieter | Zweck | Speicherdauer |
+|---|---|---|---|
+| `italyreceipt:draft:v1` (Local Storage) | ItalyReceipt | Speichert deinen Generator-Entwurf lokal auf deinem Gerät | Bis zur Löschung durch dich |
+| `italyreceipt:consent:v1` (Local Storage) | ItalyReceipt | Speichert deine Cookie-Auswahl | 6 Monate |
+| `_ga`, `_ga_<ID>` | Google Analytics | Unterscheidung von Besuchern und Sitzungen für aggregierte Statistiken | Bis zu 2 Jahre, nur mit Einwilligung |
+| `__gads`, `__gpi`, `IDE` | Google AdSense | Auslieferung von Anzeigen (auch personalisiert) und Anzeigenmessung | Laut Google bis zu 13 Monate im EWR, nur mit Einwilligung |
+
+Die beiden Einträge von ItalyReceipt im Local Storage werden ausschließlich vom Code der Seite in deinem Browser gelesen und niemals an uns gesendet.
+
+## Hosting
+
+ItalyReceipt ist eine statische Website und wird über GitHub Pages (GitHub, Inc.) bereitgestellt. Beim Aufruf der Seiten verarbeitet GitHub technische Verbindungsdaten wie deine IP-Adresse in Server-Protokollen, um die Seiten auszuliefern und die Sicherheit des Dienstes zu gewährleisten. Rechtsgrundlage ist unser berechtigtes Interesse am sicheren und zuverlässigen Betrieb der Website. Einzelheiten findest du in der [Datenschutzerklärung von GitHub](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
+
+## Schriftarten
+
+Alle auf dieser Website verwendeten Schriftarten sind lokal eingebunden (*self-hosted*). Dein Browser stellt keine Verbindung zu Google Fonts oder anderen externen Schriftdiensten her.
+
+## Statistik: Google Analytics 4
+
+Wir nutzen Google Analytics 4 (Google Ireland Ltd), um anhand aggregierter Statistiken zu verstehen, wie viele Personen die Website besuchen und welche Inhalte hilfreich sind.
+
+- Statistik-Cookies werden **erst nach deiner ausdrücklichen Einwilligung** gesetzt.
+- Laut Google protokolliert oder speichert Google Analytics 4 keine IP-Adressen von Nutzern innerhalb der EU.
+- Die Aufbewahrungsdauer in unseren Google-Analytics-Einstellungen beträgt maximal 14 Monate.
+
+Weitere Informationen findest du unter [Wie Google Daten von Websites verwendet, auf denen seine Dienste genutzt werden](https://policies.google.com/technologies/partner-sites).
+
+## Werbung: Google AdSense
+
+Damit ItalyReceipt kostenlos bleibt, blendet die Seite Anzeigen über Google AdSense (Google Ireland Ltd) ein.
+
+- **Mit deiner Einwilligung** kann Google Cookies einsetzen, um interessenbezogene Werbung anzuzeigen und deren Leistung zu messen.
+- **Ohne deine Einwilligung** können weiterhin nicht personalisierte oder eingeschränkte Anzeigen ohne Personalisierungs-Cookies erscheinen.
+
+Wir setzen den Google Consent Mode v2 ein: Vor deiner Auswahl sind Werbe- und Analysespeicher standardmäßig blockiert (`denied`) und werden nur entsprechend deiner Entscheidung freigegeben. Einstellungen für personalisierte Google-Werbung kannst du unter [adssettings.google.com](https://adssettings.google.com) verwalten.
+
+## Deine Einwilligung und Widerruf
+
+Beim ersten Besuch kannst du im Banner gleichwertig zwischen **Alle akzeptieren**, **Alle ablehnen** und **Anpassen** nach Kategorien (Unbedingt erforderlich, Statistik, Werbung) wählen. Der Generator funktioniert ohne Einschränkung auch bei Ablehnung aller optionalen Cookies.
+
+- Deine Entscheidung wird für 6 Monate unter `italyreceipt:consent:v1` im Local Storage gespeichert; danach fragen wir erneut nach.
+- Über den Link **Cookie-Einstellungen** in der Fußzeile kannst du deine Auswahl jederzeit ändern oder widerrufen.
+- Durch den Widerruf wird die Rechtmäßigkeit der bis dahin erfolgten Verarbeitung nicht berührt.
+- Zusätzlich kannst du Cookies jederzeit direkt in den Einstellungen deines Browsers blockieren oder löschen.
+
+## Buy Me a Coffee
+
+Die Schaltfläche zu Buy Me a Coffee ist ein reiner externer Link; auf unserer Seite wird kein Drittanbieter-Skript von Buy Me a Coffee geladen. Beim Besuch der externen Plattform gilt deren eigene Datenschutzerklärung.
+
+## Kontaktaufnahme per E-Mail
+
+Wenn du uns per E-Mail schreibst, verwenden wir deine Adresse und Nachricht ausschließlich zur Beantwortung deines Anliegens und speichern sie nicht länger als dafür nötig.
+
+## Rechtsgrundlagen
+
+- **Einwilligung** (Art. 6 Abs. 1 Buchst. a DSGVO) für Statistik- und Werbe-Cookies.
+- **Berechtigtes Interesse** (Art. 6 Abs. 1 Buchst. f DSGVO) für Hosting-Protokolle, IT-Sicherheit und die Beantwortung von Anfragen.
+
+## Datenübermittlungen in Drittländer
+
+Google und GitHub können Daten in den USA verarbeiten. Solche Übermittlungen stützen sich auf das EU–US Data Privacy Framework und/oder die Standardvertragsklauseln der Europäischen Kommission.
+
+## Deine Rechte nach DSGVO
+
+Gemäß Art. 15–22 DSGVO hast du das Recht auf:
+
+- Auskunft über deine personenbezogenen Daten;
+- Berichtigung oder Löschung;
+- Einschränkung der Verarbeitung;
+- Datenübertragbarkeit;
+- Widerspruch gegen Verarbeitungen auf Basis berechtigter Interessen;
+- jederzeitigen Widerruf erteilter Einwilligungen.
+
+Wende dich zur Ausübung deiner Rechte an [dev.diego.longo@gmail.com](mailto:dev.diego.longo@gmail.com). Zudem steht dir ein Beschwerderecht bei der italienischen Datenschutzaufsichtsbehörde ([Garante per la protezione dei dati personali](https://www.garanteprivacy.it)) oder bei der Aufsichtsbehörde des EU-Mitgliedstaats deines Aufenthalts- oder Arbeitsorts zu.
+
+## Minderjährige
+
+ItalyReceipt richtet sich nicht an Kinder und Jugendliche unter 14 Jahren.
+
+## Änderungen dieser Erklärung
+
+Wir passen diese Datenschutzerklärung an, wenn sich die Website, eingesetzte Dienste oder rechtliche Vorgaben ändern. Die jeweils aktuelle Fassung wird mit neuem Stand auf dieser Seite veröffentlicht. Letzte Aktualisierung: 30. November 2026.
+
+## Haftungsausschluss
+
+ItalyReceipt stellt allgemeine Informationen und einen Dokumentengenerator bereit. Dies stellt keine steuerliche, rechtliche oder buchhalterische Beratung dar. Vorschriften und Sätze können sich ändern; für ausgestellte Dokumente trägst du selbst die Verantwortung.

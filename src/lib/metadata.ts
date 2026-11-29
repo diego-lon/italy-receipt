@@ -43,7 +43,7 @@ interface PageMetadataInput {
   description: string;
   /** Use the title as-is instead of appending the site name. */
   absoluteTitle?: boolean;
-  article?: { modifiedTime: string };
+  article?: { publishedTime?: string; modifiedTime: string };
 }
 
 /** Canonical URL, hreflang alternates, Open Graph and Twitter cards for one page. */
@@ -68,7 +68,10 @@ export function pageMetadata({ locale, page, title, description, absoluteTitle, 
       title,
       description,
       images: [image],
-      ...(article && { modifiedTime: article.modifiedTime }),
+      ...(article && {
+        ...(article.publishedTime && { publishedTime: article.publishedTime }),
+        modifiedTime: article.modifiedTime,
+      }),
     },
     twitter: { card: "summary_large_image", title, description, images: [image] },
   };

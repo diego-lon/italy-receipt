@@ -263,36 +263,52 @@ const fr: Dictionary = {
     title: "Questions fréquentes",
     items: [
       {
-        q: "Qu'est-ce qu'un reçu de prestazione occasionale ?",
-        a: "C'est le document que vous émettez lorsque vous êtes payé pour un travail indépendant occasionnel en Italie sans numéro de TVA (Partita IVA). Il indique qui a réalisé le travail, pour qui, le montant brut, l'éventuelle retenue à la source et le montant net à payer.",
+        q: "Qu'est-ce qu'un reçu de prestazione occasionale en Italie ?",
+        a: "C'est le justificatif fiscal que vous émettez lorsque vous êtes rémunéré pour une mission ponctuelle de travail indépendant en Italie sans numéro de TVA (Partita IVA), régi par l'art. 2222 du Code civil italien et l'art. 67, al. 1, let. l du TUIR. Consultez notre [guide pour travailler en Italie sans Partita IVA](/fr/travailler-en-italie-sans-partita-iva/) pour connaître les conditions.",
       },
       {
-        q: "Existe-t-il un plafond de 5 000 € pour le travail occasionnel ?",
-        a: "Pas un plafond de revenus. 5 000 € est le seuil INPS : au-delà, sur une même année civile et tous clients confondus, des cotisations sociales sont dues sur la part qui dépasse. Ce qui rend un travail occasionnel, c'est sa nature (ni habituel, ni continu), pas le montant.",
+        q: "Comment remplir le reçu et quelles mentions obligatoires doit-il comporter ?",
+        a: "Il doit mentionner un numéro progressif et la date, vos coordonnées et votre codice fiscale italien, celles du client (Partita IVA ou code fiscal), la description précise de la mission, le brut et le net, la mention hors champ TVA (art. 5 DPR 633/1972), la déclaration relative au seuil INPS de 5 000 €, le mode de paiement et votre signature. Suivez notre guide sur [comment facturer en Italie sans numéro de TVA](/fr/comment-facturer-en-italie-sans-tva/).",
       },
       {
-        q: "Quelle retenue à la source est appliquée ?",
-        a: "20 % (ritenuta d'acconto) lorsque le client est une entreprise, une association ou un professionnel italien. Aucune retenue lorsque le client est un particulier ou une société étrangère. Les non-résidents payés par une entreprise italienne subissent une retenue libératoire de 30 %, sauf convention fiscale applicable.",
+        q: "Quelle différence entre un reçu de travail occasionnel et une facture (fattura) ?",
+        a: "En Italie, une fattura (facture électronique transmise via le système SDI) est réservée aux titulaires d'une Partita IVA. Le travail occasionnel étant hors champ de la TVA, un reçu signé en PDF ou sur papier constitue le seul document légal : découvrez notre [modèle de reçu pour l'Italie](/fr/modele-recu-italie/).",
       },
       {
-        q: "Quand faut-il le timbre de 2 € ?",
-        a: "Lorsque le reçu dépasse 77,47 €. Collez une marca da bollo de 2 € sur l'original (vous pouvez reporter son numéro de série sur le reçu). Vous pouvez refacturer les 2 € au client.",
+        q: "Peut-on émettre un reçu en Italie sans posséder de Partita IVA ?",
+        a: "Oui, à condition que l'activité reste véritablement occasionnelle : ponctuelle, ni habituelle, ni continue, ni organisée professionnellement. Dès lors que l'activité devient régulière ou suivie, l'ouverture d'une Partita IVA est obligatoire quel que soit le montant perçu.",
       },
       {
-        q: "Ai-je besoin d'un numéro de TVA (Partita IVA) ?",
-        a: "Pas pour un travail occasionnel. Il vous en faut un lorsque l'activité devient habituelle, continue ou organisée, quel que soit le montant de vos revenus.",
+        q: "Comment fonctionne la retenue à la source de 20 % (ritenuta d'acconto) et quand s'applique-t-elle ?",
+        a: "Lorsque le client est une société, une association ou un professionnel italien assujetti au régime ordinaire, il retient 20 % du montant brut à titre d'acompte sur votre impôt italien sur le revenu (IRPEF) et le reverse à l'État via le formulaire F24. Aucune retenue (0 %) ne s'applique avec un particulier, un client au regime forfettario ou une entreprise étrangère sans présence en Italie. Les non-résidents payés par une entreprise italienne pour un travail effectué en Italie subissent une retenue libératoire de 30 %, sauf convention fiscale.",
       },
       {
-        q: "Les étrangers peuvent-ils utiliser ItalyReceipt ?",
-        a: "Oui. Il vous faut un codice fiscale italien. Le générateur gère les travailleurs non résidents et les clients étrangers, et crée des PDF bilingues (italien + anglais, espagnol, français ou allemand).",
+        q: "Comment calculer le montant net à percevoir (ou retrouver le brut à partir du net) ?",
+        a: "En dessous de 5 000 € par an avec une entreprise italienne, retranchez 20 % de retenue du brut : pour 1 000 € brut, vous percevez 800 € net. Si vous avez négocié un montant net en poche, divisez par 0,80 (800 € / 0,80 = 1 000 € brut) ou utilisez le calculateur inversé intégré au générateur.",
       },
       {
-        q: "Mes données sont-elles en sécurité ?",
-        a: "Vos données ne quittent jamais votre appareil : le PDF est créé dans votre navigateur et les informations sont enregistrées uniquement dans son stockage local. Vous pouvez les supprimer à tout moment avec « Effacer les données ».",
+        q: "Que se passe-t-il au-delà du seuil annuel de 5 000 € pour les cotisations INPS ?",
+        a: "5 000 € n'est ni un plafond de gains ni une franchise d'impôt sur le revenu (l'IRPEF s'applique dès le premier euro), mais le seuil annuel de la Gestione Separata de l'INPS tous clients confondus (encaissements de l'année civile). Seule la fraction dépassant 5 000 € supporte des cotisations sociales (33,72 % en 2026, ou 24 % si vous avez déjà une couverture obligatoire), réparties à raison de 2/3 pour le client et 1/3 déduit sur votre reçu : lisez le [guide du plafond de 5 000 € en Italie](/fr/plafond-5000-euros-italie/).",
       },
       {
-        q: "Dois-je signer le reçu ?",
-        a: "Oui. Imprimez-le et signez-le, ou signez le PDF électroniquement, puis envoyez-le à votre client. Conservez-en une copie pendant au moins cinq ans.",
+        q: "Quand faut-il apposer le timbre fiscal de 2 € (marca da bollo) ?",
+        a: "Dès que le montant brut du reçu dépasse 77,47 €. Achetez une marca da bollo italienne de 2 € datée au plus tard du jour du reçu, collez-la sur l'original, reportez son numéro à 14 chiffres et, si convenu, refacturez ces 2 € au client (hors retenue).",
+      },
+      {
+        q: "Existe-t-il une alternative numérique gratuite au carnet de reçus papier ?",
+        a: "Oui : aucun carnet préimprimé n'est requis par la loi italienne. Un PDF numéroté chronologiquement comportant toutes les mentions légales est pleinement valable ; l'exemplaire papier original ne reste nécessaire que pour y coller physiquement le timbre fiscal de 2 € au-delà de 77,47 €.",
+      },
+      {
+        q: "Les étrangers et non-résidents peuvent-ils utiliser ItalyReceipt ?",
+        a: "Oui, dès lors que vous disposez d'un codice fiscale italien (et d'un titre de séjour autorisant le travail pour les ressortissants hors UE en Italie). Le générateur gère la retenue de 30 % des non-résidents, les conventions fiscales, les clients étrangers et les PDF bilingues : voir [prestazione occasionale pour les étrangers](/fr/prestazione-occasionale-etrangers/).",
+      },
+      {
+        q: "Le téléchargement du PDF est-il vraiment gratuit et mes données sont-elles privées ?",
+        a: "Oui, la création et le téléchargement du PDF sont 100 % gratuits et sans inscription. Tout fonctionne dans votre navigateur : vos informations restent stockées localement sur votre appareil et ne sont jamais transmises à un serveur, comme précisé dans notre [politique de confidentialité](/fr/confidentialite/).",
+      },
+      {
+        q: "ItalyReceipt remplace-t-il un expert-comptable et dois-je signer le reçu ?",
+        a: "ItalyReceipt génère un modèle de reçu fondé sur les règles générales italiennes et ne remplace pas l'avis d'un commercialista ou d'un CAF. Signez toujours le reçu (à la main ou électroniquement), transmettez-le au client et conservez une copie avec la preuve de paiement pendant au moins cinq ans.",
       },
     ],
   },

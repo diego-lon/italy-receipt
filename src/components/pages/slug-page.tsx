@@ -25,9 +25,11 @@ export async function slugMetadata(locale: Locale, slug: string): Promise<Metada
   return pageMetadata({
     locale,
     page,
-    title: meta.title,
+    title: meta.seoTitle ?? meta.title,
     description: meta.description,
-    ...(page.type === "guide" && { article: { modifiedTime: meta.updated } }),
+    ...(page.type === "guide" && {
+      article: { publishedTime: meta.published, modifiedTime: meta.updated },
+    }),
   });
 }
 

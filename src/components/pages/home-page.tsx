@@ -8,7 +8,7 @@ import { Hero } from "@/components/home/hero";
 import { HowItWorks } from "@/components/home/how-it-works";
 import { Personas } from "@/components/home/personas";
 import { SectionHeading } from "@/components/home/section-heading";
-import { JsonLd } from "@/components/seo/json-ld";
+import { JsonLd, organizationId, organizationJsonLd, websiteId, websiteJsonLd } from "@/components/seo/json-ld";
 import { loadGuideMetas } from "@/lib/content";
 import { getDictionary } from "@/lib/i18n";
 import type { Locale } from "@/lib/i18n/config";
@@ -31,7 +31,6 @@ export async function HomePage({ locale }: { locale: Locale }) {
   const dict = getDictionary(locale);
   const guides = await loadGuideMetas(locale);
   const url = absoluteUrl(pathFor(locale, { type: "home" }));
-  const websiteId = `${absoluteUrl("/")}#website`;
 
   return (
     <>
@@ -39,7 +38,8 @@ export async function HomePage({ locale }: { locale: Locale }) {
         data={{
           "@context": "https://schema.org",
           "@graph": [
-            { "@type": "WebSite", "@id": websiteId, name: site.name, url: absoluteUrl("/") },
+            organizationJsonLd(),
+            websiteJsonLd(),
             {
               "@type": "WebApplication",
               name: site.name,
@@ -51,6 +51,7 @@ export async function HomePage({ locale }: { locale: Locale }) {
               browserRequirements: "Requires JavaScript",
               isAccessibleForFree: true,
               offers: { "@type": "Offer", price: "0", priceCurrency: "EUR" },
+              publisher: { "@id": organizationId },
               isPartOf: { "@id": websiteId },
             },
             faqJsonLd(dict.faq),

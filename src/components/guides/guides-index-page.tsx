@@ -1,5 +1,5 @@
 import { Breadcrumbs, breadcrumbJsonLd } from "@/components/site/breadcrumbs";
-import { JsonLd } from "@/components/seo/json-ld";
+import { JsonLd, organizationId, organizationJsonLd, websiteId } from "@/components/seo/json-ld";
 import { loadGuideMetas } from "@/lib/content";
 import { getDictionary } from "@/lib/i18n";
 import type { Locale } from "@/lib/i18n/config";
@@ -18,12 +18,15 @@ export async function GuidesIndexPage({ locale }: { locale: Locale }) {
         data={{
           "@context": "https://schema.org",
           "@graph": [
+            organizationJsonLd(),
             {
               "@type": "CollectionPage",
               name: dict.meta.guidesTitle,
               description: dict.meta.guidesDescription,
               url: absoluteUrl(path),
               inLanguage: locale,
+              publisher: { "@id": organizationId },
+              isPartOf: { "@id": websiteId },
               mainEntity: {
                 "@type": "ItemList",
                 itemListElement: guides.map(({ id, meta }, index) => ({

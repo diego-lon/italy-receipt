@@ -1,6 +1,39 @@
+import type { ReactNode } from "react";
+import Link from "next/link";
 import { Plus } from "lucide-react";
 import type { Dictionary } from "@/lib/i18n";
 import { SectionHeading } from "./section-heading";
+
+const markdownLinkPattern = /\[([^\]]+)\]\(([^)]+)\)/g;
+
+/** Renders `[label](/path/)` segments as crawlable internal links while keeping plain text untouched. */
+function renderAnswer(text: string): ReactNode {
+  const parts: ReactNode[] = [];
+  let lastIndex = 0;
+  for (const match of text.matchAll(markdownLinkPattern)) {
+    const index = match.index ?? 0;
+    if (index > lastIndex) parts.push(text.slice(lastIndex, index));
+    const [, label, href] = match;
+    parts.push(
+      <Link
+        key={`${index}-${href}`}
+        href={href}
+        className="font-medium text-foreground underline underline-offset-4 hover:text-primary"
+      >
+        {label}
+      </Link>,
+    );
+    lastIndex = index + match[0].length;
+  }
+  if (lastIndex === 0) return text;
+  if (lastIndex < text.length) parts.push(text.slice(lastIndex));
+  return parts;
+}
+
+/** Strips `[label](/path/)` markdown syntax so JSON-LD `Answer.text` matches visible DOM text 1:1. */
+export function plainFaqAnswer(text: string) {
+  return text.replace(markdownLinkPattern, "$1");
+}
 
 /** Native <details> keeps every answer in the static HTML (crawlable, works without JavaScript). */
 export function Faq({ t }: { t: Dictionary["faq"] }) {
@@ -17,7 +50,7 @@ export function Faq({ t }: { t: Dictionary["faq"] }) {
                 className="size-5 shrink-0 text-muted-foreground transition-transform group-open:rotate-45 motion-reduce:transition-none"
               />
             </summary>
-            <p className="px-5 pb-5 leading-relaxed text-muted-foreground sm:px-6">{item.a}</p>
+            <p className="px-5 pb-5 leading-relaxed text-muted-foreground sm:px-6">{renderAnswer(item.a)}</p>
           </details>
         ))}
       </div>
@@ -31,7 +64,7 @@ export function faqJsonLd(t: Dictionary["faq"]) {
     mainEntity: t.items.map((item) => ({
       "@type": "Question",
       name: item.q,
-      acceptedAnswer: { "@type": "Answer", text: item.a },
+      acceptedAnswer: { "@type": "Answer", text: plainFaqAnswer(item.a) },
     })),
   };
 }
