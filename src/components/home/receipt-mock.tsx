@@ -1,15 +1,25 @@
 import { FileDown } from "lucide-react";
+import type { Locale } from "@/lib/i18n/config";
 import { pdfStrings } from "@/lib/pdf/strings";
 import { formatDocumentDate } from "@/lib/receipt";
 import { site } from "@/lib/site";
 import { formatEuro } from "@/lib/tax/money";
 import { cn } from "@/lib/utils";
 
-const it = pdfStrings.it;
-const euro = (cents: number) => formatEuro(cents, it.intl);
+const mockExtras: Record<Locale, { stamp: string; item: string; withholding: string }> = {
+  it: { stamp: "Bollo", item: "Progetto grafico — brochure", withholding: "Ritenuta d'acconto 20%" },
+  en: { stamp: "Stamp", item: "Graphic design — brochure", withholding: "20% withholding tax" },
+  es: { stamp: "Sello", item: "Diseño gráfico — folleto", withholding: "Retención 20%" },
+  fr: { stamp: "Timbre", item: "Création graphique — brochure", withholding: "Retenue à la source 20 %" },
+  de: { stamp: "Stempel", item: "Grafikdesign — Broschüre", withholding: "Quellensteuer 20 %" },
+};
 
 /** Decorative preview of a real Italian receipt: €1,000 gross, 20% withholding, €800 net. */
-export function ReceiptMock({ className }: { className?: string }) {
+export function ReceiptMock({ locale, className }: { locale: Locale; className?: string }) {
+  const s = pdfStrings[locale];
+  const extra = mockExtras[locale];
+  const euro = (cents: number) => formatEuro(cents, s.intl);
+
   return (
     <div aria-hidden className={cn("relative mx-auto w-full max-w-[23rem] select-none", className)}>
       <div className="absolute -inset-8 rounded-[3rem] bg-linear-to-br from-primary/25 via-sky-200/30 to-transparent blur-3xl" />
@@ -17,49 +27,49 @@ export function ReceiptMock({ className }: { className?: string }) {
         <div className="flex items-start justify-between gap-4">
           <div>
             <p className="text-[0.65rem] font-semibold tracking-wider text-primary uppercase">
-              {it.number} 1/2026 · {formatDocumentDate(site.rulesReviewed)}
+              {s.number} 1/2026 · {formatDocumentDate(site.rulesReviewed)}
             </p>
-            <p className="mt-1.5 text-[0.95rem] leading-snug font-bold">{it.title}</p>
+            <p className="mt-1.5 text-[0.95rem] leading-snug font-bold">{s.title}</p>
           </div>
           <div className="flex size-14 shrink-0 rotate-6 flex-col items-center justify-center rounded-md border-2 border-dashed border-rose-300 bg-rose-50 text-rose-600">
-            <span className="text-[0.55rem] font-semibold tracking-wide uppercase">Bollo</span>
+            <span className="text-[0.55rem] font-semibold tracking-wide uppercase">{extra.stamp}</span>
             <span className="text-base leading-none font-extrabold">€ 2</span>
           </div>
         </div>
 
         <dl className="mt-5 grid grid-cols-2 gap-3 text-xs">
           <div>
-            <dt className="text-slate-500">{it.provider}</dt>
+            <dt className="text-slate-500">{s.provider}</dt>
             <dd className="mt-0.5 font-semibold">Giulia Rossi</dd>
           </div>
           <div>
-            <dt className="text-slate-500">{it.client}</dt>
+            <dt className="text-slate-500">{s.client}</dt>
             <dd className="mt-0.5 font-semibold">Studio Bianchi S.r.l.</dd>
           </div>
         </dl>
 
         <div className="mt-4 flex items-center justify-between rounded-lg bg-slate-50 px-3 py-2.5 text-xs">
-          <span>Progetto grafico — brochure</span>
+          <span>{extra.item}</span>
           <span className="font-medium tabular">{euro(100_000)}</span>
         </div>
 
         <dl className="mt-4 grid gap-2 text-xs">
           <div className="flex justify-between gap-4">
-            <dt className="text-slate-600">{it.gross}</dt>
+            <dt className="text-slate-600">{s.gross}</dt>
             <dd className="font-medium tabular">{euro(100_000)}</dd>
           </div>
           <div className="flex justify-between gap-4">
-            <dt className="text-slate-600">Ritenuta d&apos;acconto 20%</dt>
+            <dt className="text-slate-600">{extra.withholding}</dt>
             <dd className="font-medium text-rose-600 tabular">− {euro(20_000)}</dd>
           </div>
           <div className="mt-1 flex items-center justify-between gap-4 border-t border-dashed border-slate-200 pt-3">
-            <dt className="text-sm font-bold">{it.net}</dt>
+            <dt className="text-sm font-bold">{s.net}</dt>
             <dd className="text-lg font-extrabold text-primary tabular">{euro(80_000)}</dd>
           </div>
         </dl>
 
         <div className="mt-6 flex items-end justify-between gap-6">
-          <p className="max-w-[11rem] text-[0.6rem] leading-relaxed text-slate-400">{it.stampPaid}</p>
+          <p className="max-w-[11rem] text-[0.6rem] leading-relaxed text-slate-400">{s.stampPaid}</p>
           <div className="w-28 text-center">
             <svg viewBox="0 0 120 36" className="h-8 w-full text-slate-700" fill="none">
               <path
@@ -70,7 +80,7 @@ export function ReceiptMock({ className }: { className?: string }) {
                 strokeLinejoin="round"
               />
             </svg>
-            <p className="border-t border-slate-300 pt-1 text-[0.6rem] text-slate-500">{it.signature}</p>
+            <p className="border-t border-slate-300 pt-1 text-[0.6rem] text-slate-500">{s.signature}</p>
           </div>
         </div>
       </div>
@@ -80,7 +90,7 @@ export function ReceiptMock({ className }: { className?: string }) {
           <FileDown className="size-4" />
         </span>
         <span className="text-xs leading-tight">
-          <span className="block font-semibold">ricevuta-1-2026-giulia-rossi.pdf</span>
+          <span className="block font-semibold">{s.fileName}-1-2026-giulia-rossi.pdf</span>
           <span className="text-slate-400">PDF · A4</span>
         </span>
       </div>

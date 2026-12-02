@@ -51,7 +51,7 @@ export function Hero({ locale, t }: { locale: Locale; t: Dictionary["hero"] }) {
             ))}
           </ul>
         </div>
-        <ReceiptMock className="hidden lg:block" />
+        <ReceiptMock locale={locale} className="hidden lg:block" />
       </div>
     </section>
   );

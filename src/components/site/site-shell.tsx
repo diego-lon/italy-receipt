@@ -7,6 +7,7 @@ import { getDictionary } from "@/lib/i18n";
 import type { Locale } from "@/lib/i18n/config";
 import { pathFor } from "@/lib/routes";
 import { cn } from "@/lib/utils";
+import { LocaleBanner } from "./locale-banner";
 import { SiteFooter } from "./site-footer";
 import { SiteHeader } from "./site-header";
 
@@ -33,6 +34,7 @@ export function SiteShell({ locale, children }: { locale: Locale; children: Reac
           {children}
         </main>
         <SiteFooter locale={locale} dict={dict} />
+        <LocaleBanner locale={locale} />
         <Toaster position="top-center" />
       </body>
     </html>
