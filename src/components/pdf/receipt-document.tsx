@@ -43,9 +43,7 @@ const styles = StyleSheet.create({
   },
   header: { flexDirection: "row", justifyContent: "space-between", alignItems: "flex-start", gap: 24 },
   headerText: { flex: 1 },
-  title: { fontSize: 14, fontWeight: 700, lineHeight: 1.25 },
-  titleTranslation: { fontSize: 9.5, lineHeight: 1.3, fontStyle: "italic", color: muted, marginTop: 2 },
-  meta: { flexDirection: "row", gap: 28, marginTop: 10 },
+  meta: { flexDirection: "row", gap: 28 },
   metaLabel: caps,
   metaValue: { fontSize: 11, fontWeight: 600, marginTop: 1 },
   stamp: {
@@ -185,7 +183,6 @@ export function ReceiptDocument({ data }: { data: ReceiptPdfData }) {
     if (data.stampId) notes.push(both((t) => interpolate(t.stampSerial, { id: data.stampId })));
   }
 
-  const [title, titleTranslation] = both((t) => t.title);
   const parties = [
     { heading: label((t) => t.provider), party: data.provider, taxLabel: label((t) => t.taxCode) },
     { heading: label((t) => t.client), party: data.client, taxLabel: label((t) => t.clientTaxCode) },
@@ -195,14 +192,12 @@ export function ReceiptDocument({ data }: { data: ReceiptPdfData }) {
     <Document
       title={`${p.number} ${data.number}${data.provider.name ? ` – ${data.provider.name}` : ""}`}
       author={data.provider.name}
-      subject={title}
+      subject={p.title}
       language={p.intl}
     >
       <Page size="A4" style={styles.page}>
         <View style={styles.header}>
           <View style={styles.headerText}>
-            <Text style={styles.title}>{title}</Text>
-            {titleTranslation ? <Text style={styles.titleTranslation}>{titleTranslation}</Text> : null}
             <View style={styles.meta}>
               <View>
                 <Text style={styles.metaLabel}>{label((t) => t.number)}</Text>
